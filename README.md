@@ -34,6 +34,8 @@ These servers aim to demonstrate MCP features and the TypeScript and Python SDKs
 
 ## Official Servers
 
+- **[PyKevlar](https://github.com/pykevlar/pykevlar)** - Rust + C Python 3.10-3.14 decompiler-exposure auditor & ChaCha20/BCC binary compiler MCP server (`pykevlar-mcp` via `pip install pykevlar`).
+
 Official integrations are maintained by companies building production ready MCP servers for their platforms.
 
 - **[1mcpserver](https://github.com/particlefuture/1mcpserver)** - MCP of MCPs. Automatic discovery and configure MCP servers on your local machine. Fully REMOTE! Just use [https://mcp.1mcpserver.com/mcp/](https://mcp.1mcpserver.com/mcp/)
